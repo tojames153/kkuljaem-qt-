@@ -159,7 +159,34 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['공동체', '하나', '교회', '형제', '이웃'],
+    keywords: ['종말', '심판', '재림', '하나님나라'],
+    ccm: {
+      children: '주님 다시 오실 거야 (어린이찬송)',
+      youth: '어느 날 갑자기 - 이천 (CCM)',
+      young_adult: '주 오실 때까지 (워십)',
+      senior: '저 높은 곳을 향하여 (찬송가 488장)',
+    },
+  },
+  {
+    keywords: ['영원', '천국', '하늘나라'],
+    ccm: {
+      children: '천국에서 만나요 (어린이찬송)',
+      youth: '영원히 주만 바라볼래요 - 소원 (CCM)',
+      young_adult: '그 날을 기다리네 (워십)',
+      senior: '나의 갈 길 다 가도록 (찬송가 384장)',
+    },
+  },
+  {
+    keywords: ['충성', '깨어있음', '깨어'],
+    ccm: {
+      children: '선한 청지기 되어요 (어린이CCM)',
+      youth: '마지막 날까지 충성 - 예수전도단 (CCM)',
+      young_adult: '나 맡은 본분은 (워십)',
+      senior: '믿음으로 사는 자는 (찬송가 430장)',
+    },
+  },
+  {
+    keywords: ['공동체', '하나됨', '교회', '형제', '이웃'],
     ccm: {
       children: '우리 모두 다 함께 (어린이찬송)',
       youth: '함께 모여 찬양해 - 캠퍼스워십 (CCM)',
