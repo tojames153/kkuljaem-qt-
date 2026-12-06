@@ -60,7 +60,7 @@ const seasonCcm: Record<string, CcmSet> = {
 // 주제 키워드 → 연령별 찬양 매핑
 const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
   {
-    keywords: ['기다림', '소망', '기대', '인내'],
+    keywords: ['기다림', '기다리', '소망', '기대', '인내'],
     ccm: {
       children: '하나님은 너를 지키시는 분 (어린이찬송)',
       youth: '소망을 품고 - 제이어스 (CCM)',
@@ -114,7 +114,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['찬양', '찬미', '영광', '경배'],
+    keywords: ['찬양', '찬미', '찬가', '영광', '경배'],
     ccm: {
       children: '내 입술의 찬양이 (어린이찬송)',
       youth: '주님께 드려요 - 옹기장이 (CCM)',
@@ -132,7 +132,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['용기', '담대', '두려움', '무서'],
+    keywords: ['용기', '담대', '두려움', '두려워', '무서'],
     ccm: {
       children: '두려워 말라 (어린이찬송)',
       youth: '담대하라 겁내지 말아라 - 예수전도단 (CCM)',
@@ -150,7 +150,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['용서', '회개', '돌이킴', '죄'],
+    keywords: ['용서', '회개', '돌이킴', '돌아오', '죄'],
     ccm: {
       children: '아버지 사랑해요 (어린이CCM)',
       youth: '주님 앞에 나아갑니다 - 소원 (CCM)',
@@ -264,6 +264,24 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
       youth: '선한 목자 되신 우리 주 - 어노인팅 (CCM)',
       young_adult: '여호와 로이 (워십)',
       senior: '목자 되신 우리 주 (찬송가 370장)',
+    },
+  },
+  {
+    keywords: ['사명', '부르심', '소명', '뽑으심'],
+    ccm: {
+      children: '예수님의 일꾼이 되겠어요 (어린이CCM)',
+      youth: '나의 삶을 드립니다 - 아이자야 (CCM)',
+      young_adult: '부르신 곳에서 (워십)',
+      senior: '부름 받아 나선 이 몸 (찬송가 487장)',
+    },
+  },
+  {
+    keywords: ['준비', '예비', '광야', '새 일'],
+    ccm: {
+      children: '예수님 오실 길 준비해요 (어린이찬송)',
+      youth: '주의 길을 예비하라 - 어노인팅 (CCM)',
+      young_adult: '광야에서 (워십)',
+      senior: '오랫동안 기다리던 (찬송가 102장)',
     },
   },
 ];
