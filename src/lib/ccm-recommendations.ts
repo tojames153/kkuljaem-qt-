@@ -123,7 +123,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['치유', '회복', '고침', '아픔', '눈물'],
+    keywords: ['치유', '회복', '고침', '아픔', '눈물', '위로'],
     ccm: {
       children: '예수님이 함께하시면 (어린이CCM)',
       youth: '치유자 - 뉴젠워십 (CCM)',
@@ -132,7 +132,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['용기', '담대', '두려움', '무서'],
+    keywords: ['용기', '담대', '두려움', '두려워', '무서'],
     ccm: {
       children: '두려워 말라 (어린이찬송)',
       youth: '담대하라 겁내지 말아라 - 예수전도단 (CCM)',
@@ -159,7 +159,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['공동체', '하나', '교회', '형제', '이웃'],
+    keywords: ['공동체', '하나됨', '교회', '형제', '이웃'],
     ccm: {
       children: '우리 모두 다 함께 (어린이찬송)',
       youth: '함께 모여 찬양해 - 캠퍼스워십 (CCM)',
