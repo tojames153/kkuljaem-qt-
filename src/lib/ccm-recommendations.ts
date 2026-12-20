@@ -60,7 +60,7 @@ const seasonCcm: Record<string, CcmSet> = {
 // 주제 키워드 → 연령별 찬양 매핑
 const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
   {
-    keywords: ['기다림', '소망', '기대', '인내'],
+    keywords: ['기다림', '기다리', '소망', '기대', '인내'],
     ccm: {
       children: '하나님은 너를 지키시는 분 (어린이찬송)',
       youth: '소망을 품고 - 제이어스 (CCM)',
@@ -132,7 +132,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['용기', '담대', '두려움', '무서'],
+    keywords: ['용기', '담대', '두려움', '두려워', '무서'],
     ccm: {
       children: '두려워 말라 (어린이찬송)',
       youth: '담대하라 겁내지 말아라 - 예수전도단 (CCM)',
@@ -159,7 +159,7 @@ const themeCcm: { keywords: string[]; ccm: CcmSet }[] = [
     },
   },
   {
-    keywords: ['공동체', '하나', '교회', '형제', '이웃'],
+    keywords: ['공동체', '하나됨', '연합', '교회', '형제', '이웃'],
     ccm: {
       children: '우리 모두 다 함께 (어린이찬송)',
       youth: '함께 모여 찬양해 - 캠퍼스워십 (CCM)',
